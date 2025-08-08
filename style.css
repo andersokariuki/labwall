@@ -1,0 +1,27 @@
+.de{
+    width: 500px;
+    height: 500px;
+    background-color: black;
+}
+.a{
+    color: blue;
+}
+.b{
+    color: green;
+}
+.c{
+    color: yellow;
+}
+.d{
+    color: purple;
+}
+.e{
+    color: red;
+}
+.f{
+    color: white;
+}
+.as{
+    border-color: green;
+    width: 45px;
+}
